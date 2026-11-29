@@ -31,21 +31,22 @@
     "icon": "https://icons.duckduckgo.com/ip3/rss.chanu.info.ico",
     "slug": "rss",
     "status": "down",
-    "uptime": "83.57%",
+    "uptime": "83.56%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "15.73%",
+    "uptimeYear": "15.67%",
     "time": 1296,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1296,
+    "timeYear": 1293,
     "dailyMinutesDown": {
       "2026-01-24": 1281,
       "2026-01-23": 1440,
       "2026-01-22": 168,
-      "2026-11-28": 1244,
+      "2026-11-29": 103,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -368,9 +369,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1110,
+    "timeYear": 1106,
     "dailyMinutesDown": {
-      "2026-11-28": 1244,
+      "2026-11-29": 103,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -733,8 +735,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -742,17 +743,17 @@
     "url": "https://vault.chanu.info",
     "icon": "https://icons.duckduckgo.com/ip3/vault.chanu.info.ico",
     "slug": "vault",
-    "status": "down",
-    "uptime": "97.03%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.66%",
-    "uptimeYear": "87.28%",
+    "status": "up",
+    "uptime": "97.02%",
+    "uptimeDay": "79.27%",
+    "uptimeWeek": "97.04%",
+    "uptimeMonth": "94.98%",
+    "uptimeYear": "87.23%",
     "time": 2513,
-    "timeDay": 11885,
-    "timeWeek": 16165,
-    "timeMonth": 8560,
-    "timeYear": 2889,
+    "timeDay": 6620,
+    "timeWeek": 14314,
+    "timeMonth": 8342,
+    "timeYear": 2890,
     "dailyMinutesDown": {
       "2026-01-24": 1281,
       "2026-01-23": 1440,
@@ -850,7 +851,8 @@
       "2026-10-31": 513,
       "2026-11-10": 16,
       "2026-11-09": 467,
-      "2026-11-28": 0
+      "2026-11-29": 103,
+      "2026-11-28": 196
     }
   }
 ]
